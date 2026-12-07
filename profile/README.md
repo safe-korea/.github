@@ -119,7 +119,7 @@ safeKor는 정부 경보를 대신 받는 앱이 아닙니다. 재난문자·정
 
 | App | Server | Data | Release |
 | :--- | :--- | :--- | :--- |
-| Flutter · Dart | Cloudflare Workers | 국민안전24 민방위 대피시설 | Google Play (비공개 테스트) |
+| Flutter · Dart | Cloudflare Workers | 국민안전24 민방위 대피시설 | Google Play (정식 출시) |
 | Android 알림 연결 (Kotlin) | Workers Cache · Rate Limit | OpenStreetMap 도로 데이터 | Shorebird 코드 업데이트 |
 | iPhone PWA | Web Push | 행정안전부 행동요령 | GitHub Actions |
 
