@@ -10,6 +10,12 @@
 인터넷이 끊겨도 미리 저장한 대피소·지도·행동요령을 꺼내 볼 수 있는 민간 비상 대비 앱입니다.
 
 <p>
+  <a href="https://play.google.com/store/apps/details?id=kr.safekor.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/ko_badge_web_generic.png" height="76" alt="Google Play에서 다운로드"></a>
+  <br>
+  <sub>Android 무료 · 회원가입 없음 · 아이폰은 웹에서 써보기로 이용</sub>
+</p>
+
+<p>
   <a href="https://safe-korea-shelter-api.trovapp.workers.dev/app/"><img src="https://img.shields.io/badge/웹에서_써보기-B3221A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="웹(PWA)에서 써보기"></a>
   <a href="https://github.com/safe-korea/safe-korea"><img src="https://img.shields.io/badge/App_·_Server-17352D?style=for-the-badge&logo=flutter&logoColor=white" alt="앱·서버 저장소"></a>
 </p>
